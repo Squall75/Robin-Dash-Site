@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robin Dash — Support</title>
+    <meta name="description" content="Support and information for Robin Dash, the Apple Watch native runner game.">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --sky-top: #6b9fd1;
+            --sky-bottom: #a8cce8;
+            --grass: #6fb84a;
+            --grass-dark: #4a8a32;
+            --bark: #6b4423;
+            --bark-light: #8a5a2e;
+            --robin-orange: #e87a3e;
+            --cream: #fff5e1;
+            --ink: #2a3a1f;
+            --ink-soft: #4a5a3f;
+        }
+
+        html, body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            color: var(--ink);
+            background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bottom) 60%, var(--grass) 100%);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 24px 96px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .title {
+            font-size: 56px;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            color: var(--robin-orange);
+            text-shadow: 0 3px 0 var(--bark), 0 4px 8px rgba(0,0,0,0.15);
+            margin-bottom: 4px;
+            line-height: 1;
+        }
+
+        .title .second {
+            color: #f5b840;
+        }
+
+        .tagline {
+            font-size: 18px;
+            color: var(--ink-soft);
+            font-weight: 500;
+        }
+
+        .card {
+            background: var(--cream);
+            border-radius: 24px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08), inset 0 0 0 1px rgba(255,255,255,0.5);
+        }
+
+        h2 {
+            font-size: 24px;
+            color: var(--bark);
+            margin-bottom: 16px;
+            font-weight: 800;
+        }
+
+        h3 {
+            font-size: 17px;
+            color: var(--ink);
+            margin-top: 20px;
+            margin-bottom: 6px;
+            font-weight: 700;
+        }
+
+        p {
+            margin-bottom: 12px;
+            color: var(--ink-soft);
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            padding-left: 24px;
+            position: relative;
+            margin-bottom: 8px;
+            color: var(--ink-soft);
+        }
+
+        li::before {
+            content: "🌿";
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 14px;
+        }
+
+        a {
+            color: var(--robin-orange);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-button {
+            display: inline-block;
+            background: var(--grass);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 32px;
+            font-weight: 700;
+            font-size: 17px;
+            margin-top: 8px;
+            box-shadow: 0 4px 0 var(--grass-dark);
+            transition: transform 0.1s;
+        }
+
+        .contact-button:hover {
+            text-decoration: none;
+            transform: translateY(1px);
+            box-shadow: 0 3px 0 var(--grass-dark);
+        }
+
+        footer {
+            text-align: center;
+            color: var(--ink-soft);
+            font-size: 14px;
+            margin-top: 48px;
+            opacity: 0.8;
+        }
+
+        footer a {
+            color: var(--ink);
+        }
+
+        @media (max-width: 480px) {
+            .title { font-size: 42px; }
+            .container { padding: 32px 16px 64px; }
+            .card { padding: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">ROBIN <span class="second">DASH</span></h1>
+            <p class="tagline">A storybook woodland runner for Apple Watch</p>
+        </header>
+
+        <div class="card">
+            <h2>How to Play</h2>
+            <h3>Jump</h3>
+            <p>Rotate the Digital Crown forward or backward. Each scroll launches the robin into a jump.</p>
+
+            <h3>Bash Nests</h3>
+            <p>Press the Digital Crown (a click, not a rotation) to bash through nests in your way.</p>
+
+            <h3>Tip</h3>
+            <p>One scroll equals one jump. The longer you hold and the harder you spin, the higher the leap.</p>
+        </div>
+
+        <div class="card">
+            <h2>Frequently Asked</h2>
+
+            <h3>Why isn't my crown rotation registering?</h3>
+            <p>Robin Dash only registers a jump when you start a fresh scroll. If you scroll continuously, only the first rotation jumps. Stop briefly between jumps for the cleanest control.</p>
+
+            <h3>Does Robin Dash need an iPhone?</h3>
+            <p>No. The game runs entirely on watchOS. There is no companion iPhone app.</p>
+
+            <h3>Does Robin Dash work offline?</h3>
+            <p>Yes. The game requires no internet connection. It uses no networking at all.</p>
+
+            <h3>Will the music play in silent mode?</h3>
+            <p>No. Robin Dash respects your watch's silent switch. Music and sound effects mute when your watch is silenced.</p>
+
+            <h3>Is there a way to save my high score?</h3>
+            <p>High scores stay on your watch and persist between sessions. Nothing is uploaded anywhere.</p>
+
+            <h3>What watches are supported?</h3>
+            <p>Any Apple Watch running watchOS 10 or later.</p>
+        </div>
+
+        <div class="card">
+            <h2>Contact</h2>
+            <p>Questions, bug reports, or feedback? I'd love to hear from you.</p>
+            <a href="mailto:stockwooddev@gmail.com" class="contact-button">Email Support</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Robin Dash. <a href="privacy.html">Privacy Policy</a></p>
+        </footer>
+    </div>
+</body>
+</html>
